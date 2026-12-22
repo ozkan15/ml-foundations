@@ -8,3 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+
+# datasets (re-downloadable)
+data/
+
+# notebook autosaves
+.ipynb_checkpoints/
